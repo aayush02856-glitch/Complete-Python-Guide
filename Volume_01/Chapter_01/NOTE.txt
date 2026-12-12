@@ -1,1 +1,2 @@
-There is no code in Chapter 1.
+Chapter 1 does not include any coding or practical implementation.
+It is entirely theory-based and focuses on explaining the fundamental concepts.
